@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iloncha O'yini</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>Iloncha</h1>
+            <div class="score-board">
+                <p>Ochko: <span id="score">0</span></p>
+                <p>Rekord: <span id="high-score">0</span></p>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        
+        <div class="controls-hint">
+            <p>Boshqarish uchun ⬆️ ⬇️ ⬅️ ➡️ tugmalaridan foydalaning.</p>
+            <p>Yoki ekrandagi tugmalarni bosing.</p>
+        </div>
+
+        <div class="mobile-controls">
+            <div class="row">
+                <button class="control-btn" id="upBtn">⬆️</button>
+            </div>
+            <div class="row">
+                <button class="control-btn" id="leftBtn">⬅️</button>
+                <button class="control-btn" id="downBtn">⬇️</button>
+                <button class="control-btn" id="rightBtn">➡️</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="gameOverModal" class="modal hidden">
+        <div class="modal-content">
+            <h2>O'yin Tugadi!</h2>
+            <p>Sizning ochkoyingiz: <span id="finalScore">0</span></p>
+            <button id="restartBtn">Qayta o'ynash</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
